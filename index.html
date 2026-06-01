@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Nkmuru</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:linear-gradient(135deg,#ffe4ef,#fff5fa);
+color:#444;
+overflow-x:hidden;
+}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-family:'Playfair Display',serif;
+font-size:4rem;
+color:#ff5c9d;
+}
+
+.hero p{
+margin-top:15px;
+font-size:1.1rem;
+max-width:650px;
+}
+
+.btn{
+margin-top:30px;
+padding:14px 30px;
+border:none;
+border-radius:40px;
+background:#ff75b5;
+color:white;
+cursor:pointer;
+font-size:1rem;
+}
+
+.section{
+padding:90px 10%;
+}
+
+.card{
+background:white;
+padding:35px;
+border-radius:25px;
+max-width:800px;
+margin:auto;
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+.card h2{
+margin-bottom:20px;
+color:#ff5c9d;
+}
+
+footer{
+padding:50px;
+text-align:center;
+}
+
+.heart{
+position:fixed;
+font-size:20px;
+animation:fall 8s linear infinite;
+pointer-events:none;
+}
+
+@keyframes fall{
+from{
+transform:translateY(-50px);
+opacity:1;
+}
+to{
+transform:translateY(110vh);
+opacity:0;
+}
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+<h1>🎂 Happy Birthday, Nkmuru 🎂</h1>
+
+<p>
+Selamat ulang tahun dan selamat bertambah usia!
+Semoga hari ini menjadi awal dari banyak hal baik yang akan datang. ✨
+</p>
+
+<button class="btn" onclick="document.getElementById('pesan').scrollIntoView({behavior:'smooth'})">
+Buka Ucapan 🌷
+</button>
+</section>
+
+<section class="section" id="pesan">
+<div class="card">
+
+<h2>Untuk Nkmuru 💖</h2>
+
+<p>
+Selamat ulang tahun, Nkmuru!
+
+Semoga di usia yang baru ini kamu selalu diberikan kesehatan, kebahagiaan, dan semangat dalam menjalani setiap hari.
+
+Terima kasih sudah menjadi teman kelas yang baik dan menyenangkan. Semoga semua usaha yang kamu lakukan di sekolah maupun di luar sekolah mendapatkan hasil yang terbaik.
+
+Jangan lupa untuk menikmati hari spesialmu, banyak tersenyum, dan terus menjadi pribadi yang hebat.
+
+Semoga tahun ini membawa banyak pengalaman seru, prestasi baru, dan kenangan indah yang bisa dikenang di masa depan.
+
+Selamat ulang tahun dan semoga semua harapan baikmu bisa terwujud! 🎉✨
+</p>
+
+</div>
+</section>
+
+<footer>
+<h3>🌸 Have a Wonderful Birthday, Nkmuru 🌸</h3>
+</footer>
+
+<script>
+for(let i=0;i<20;i++){
+const h=document.createElement('div');
+h.className='heart';
+h.innerHTML='💖';
+h.style.left=Math.random()*100+'vw';
+h.style.animationDelay=Math.random()*8+'s';
+document.body.appendChild(h);
+}
+</script>
+
+</body>
+</html>
